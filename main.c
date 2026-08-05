@@ -82,7 +82,8 @@ int main()
     if (log_file == NULL)
     {
         printf("Error creating log file\n");
-        return 1;
+        printf("trying second update for pr");
+	return 1;
     }
    
     printf("Enter the no.of files: ");
