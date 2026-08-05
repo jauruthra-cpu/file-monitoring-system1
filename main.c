@@ -47,7 +47,7 @@ void print_added_content(const char *filename, off_t old_size)
     fseek(fp2, old_size, SEEK_SET);
     char buffer[1024];
     size_t bytes;
-    fprintf(log_file, "\nNewly Added Content:\n");
+    fprintf(log_file, "\nNewly Added Content....TRYING TO LEARN PR PROCESSS:\n");
     while ((bytes = fread(buffer, 1, sizeof(buffer) - 1, fp2)) > 0)
     {
         buffer[bytes] = '\0';
@@ -82,7 +82,8 @@ int main()
     if (log_file == NULL)
     {
         printf("Error creating log file\n");
-        return 1;
+        printf("trying second update for pr");
+	return 1;
     }
    
     printf("Enter the no.of files: ");
